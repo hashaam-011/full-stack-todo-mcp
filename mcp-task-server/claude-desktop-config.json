@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "task-server": {
+      "command": "node",
+      "args": ["C:/Users/mkhan/mobiz/modelcontextprotocol/mcp-task-server/build/index.js"],
+      "env": {}
+    }
+  }
+}

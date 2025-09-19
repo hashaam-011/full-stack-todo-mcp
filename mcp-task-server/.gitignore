@@ -1,0 +1,12 @@
+# MCP Task Server
+
+node_modules/
+build/
+dist/
+*.log
+.env
+.env.local
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
